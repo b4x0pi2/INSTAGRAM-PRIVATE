@@ -95,7 +95,7 @@ Users are responsible for complying with all applicable laws and platform terms 
 
 Developed with ☕ and terminal aesthetics.
 
-#Mr.Babar_first *&
+# Mr.Babar_first 🥇
 
 ---
 
