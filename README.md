@@ -95,8 +95,7 @@ Users are responsible for complying with all applicable laws and platform terms 
 
 Developed with ☕ and terminal aesthetics.
 
-> “Recon first. Exploit later.”
-> "Mr babar.first 🥇
+#Mr.Babar_first *&
 
 ---
 
